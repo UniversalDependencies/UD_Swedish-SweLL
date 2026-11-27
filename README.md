@@ -106,6 +106,9 @@ Meanwhile, if you use the treebank in you work, you are encouraged to cite the f
   * started annotating syntactic calques with `CalquedLang` (cf. https://github.com/UniversalDependencies/docs/issues/1181)
   * fixed sporadic annotation errors
   * removed a duplicate sentence from the test split
+* v2.19
+  * fixed an isolated annotation errors
+  * made minor edits to the annotation guidelines 
 
 
 <pre>
