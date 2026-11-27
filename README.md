@@ -7,7 +7,7 @@ UD_Swedish-SweLL is a parallel learner treebank based on [SweLL](https://spraakb
 
 More specifically, the treebank currently features 643 sentences from [SweLL-gold](https://spraakbanken.gu.se/en/resources/swell-gold), a corpus of essays written by adult learners of Swedish as a second language (L2):
   - a test set consisting of 509 randomly selected sentences
-  - 134 sentences auhtored by French speakers (added in v2.18)
+  - 133 sentences auhtored by French speakers (added in v2.18)
 
 All essays in SweLL-gold are manually pseudonymized, error-labelled and _normalized_, i.e. accompanied by a correction hypothesis.
 Error labels are available in the MISC field.
@@ -17,7 +17,7 @@ While the current UD release only includes original learner sentences, such corr
 Each sentence-correction pair was pre-annotated with UDPipe 2 using the `swedish-talbanken-ud-2.15-241121` model. 
 The resulting annotations underwent extensive manual post-correction.
 Each pair was edited by two annotators, who are themselves L2 Swedish speakers and worked in parallel, meeting periodically to resolve disagreements. 
-In the case of the 134 sentences written by French speakers, one of the annotators has French as her L1.
+In the case of the 133 sentences written by French speakers, one of the annotators has French as her L1.
 
 In particular:
 
@@ -98,7 +98,7 @@ Meanwhile, if you use the treebank in you work, you are encouraged to cite the f
 * v2.17
   * initial release
 * v2.18
-  * added 134 sentences authored by French speakers
+  * added 133 sentences authored by French speakers
   * improved language metadata: replaced Swedish language names with 3-letter ISO codes
   * added a separate metadata item indicating the split (train, test or dev)
   * re-lemmatized misspellings according to https://github.com/UniversalDependencies/docs/issues/1179
